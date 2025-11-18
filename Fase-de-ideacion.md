@@ -1,14 +1,14 @@
-Simulador de Procesos Aeroportuarios
+# Simulador de Procesos Aeroportuarios
 
-Enunciado del problema: 
+## Enunciado del problema: 
 
 En un aeropuerto se gestionan múltiples operaciones como aterrizajes, despegues y asignación de puertas. La coordinación de estos procesos requiere una administración eficiente para evitar retrasos o conflictos.
 El proyecto busca desarrollar un simulador de procesos aeroportuarios, donde los vuelos se manejen mediante estructuras de datos dinámicas, simulando el funcionamiento de un sistema operativo.
 
-Objetivo general:
+## Objetivo general:
 Crear un simulador que gestione vuelos en diferentes estados (en espera, en ejecución y finalizados), aplicando algoritmos de búsqueda y ordenamiento, y analizando su eficiencia.
 
-Requerimientos funcionales: 
+## Requerimientos funcionales: 
 
 1. Registrar vuelos con código, destino, hora y prioridad.
 2. Mostrar todos los vuelos con su estado actual.
@@ -23,7 +23,7 @@ Requerimientos funcionales:
 11. Reiniciar la simulación vaciando las estructuras.
 12. Incluir un menú interactivo con todas las funciones.
 
-Requerimientos no funcionales
+## Requerimientos no funcionales
 1. El menú debe ser claro y fácil de usar.
 2. El tiempo de respuesta no debe superar los tres segundos.
 3. El código debe ser modular y estar comentado.
