@@ -4,7 +4,7 @@ Las siguientes historias de usuario han sido diseñadas siguiendo el estándar �
 
 ---
 
-### Usuario 2 - Registrar vuelo
+### Usuario 1 - Registrar vuelo
 **Como** operador aeroportuario  
 **Quiero** registrar un vuelo con código, destino, hora y prioridad  
 **Para** gestionarlo dentro del sistema de simulación  
